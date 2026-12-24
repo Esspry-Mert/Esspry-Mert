@@ -6,7 +6,7 @@ I'm self-taught. Most of what I build, I build together with AI agents, and noth
 
 #### What I'm working on
 
-| | |
+| Area | What I do |
 |---|---|
 | **AI search visibility** | Measuring whether ChatGPT, Perplexity, Gemini and Claude recommend a business, then fixing what keeps them from it. |
 | **AI automation** | Agent workflows and n8n pipelines that take routine work off small teams. |
